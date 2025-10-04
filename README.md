@@ -1,7 +1,7 @@
-**NestJS** CRUD Application for the **users** module 
-
+## **NestJS** CRUD Application for the **users** module 
 A simple and well-structured  **NestJS** Application for CURD(create,read,update,delete) operation for Users.
 
+-------------------------------------------------------------------------------------------------------------------------
 ## Features Of this Applicxation
 
 -create , read , update and delete functionality for user
@@ -10,7 +10,6 @@ A simple and well-structured  **NestJS** Application for CURD(create,read,update
 -Authentication, validation, and middleware integration  
 
 ## Structure Approach 
-
 src/
 |----- common. in this folder we can add enum , validation msg , response msg, constant 
 |-----entity table for user schema 
@@ -24,7 +23,7 @@ src/
 |-----main.ts
 |-----routes.ts
 
-
+-------------------------------------------------------------------------------------------------------------------------
 ## Predefined Data
  
 ## Users
@@ -45,6 +44,8 @@ src/
 ## Roles in User 
 ["ADMIN", "PERSONAL"]
 
+-------------------------------------------------------------------------------------------------------------------------
+
 ## For installation and setup 
 
 `git clone https://github.com/<your-username>/<your-repo-name>.git`
@@ -54,7 +55,8 @@ src/
 `npm install`
 
 ## Create a file named .env in the root directory of your project and add the following content:
-
+`PORT=3000`
+`MONGO_URI=mongodb://localhost:27017/nest-crud`
 
 ## Run yours application 
 `npm run start:dev`
@@ -62,6 +64,7 @@ src/
 ## By default, the server runs on:
 `http://localhost:3000`
 
+-------------------------------------------------------------------------------------------------------------------------
 
 ##Api End Points 
 
@@ -102,6 +105,10 @@ src/
   `roles: required, at least one, should be only from the predefined roles`
   `groups: required, at least one, should be only from the predefined groups`
 
+
+-------------------------------------------------------------------------------------------------------------------------
+## Other Endpoints
+
 ## PATCH /users/:id
 Partially updates an existing user from the predefined array.
 
@@ -130,6 +137,7 @@ GET /users/managed/3
 # RETURNS
 []
 
+-------------------------------------------------------------------------------------------------------------------------
 
 ## The bonus part extends the core functionality with permissions and role-based access control (RBAC).
 Predefined Permissions
@@ -178,7 +186,10 @@ Not Allowed Request – (VIEWER Role with No "CREATE" Permission)
 ## Response For this
 "ERROR: Not allowed to perform action due to insufficient permissions."
 
-
+Author
+Shaveta Singh
+Full Stack MEAN Developer
+[LinkedIn](https://www.linkedin.com/public-profile/settings) | [GitHub](https://github.com/Shavetaarnav)
 
 
 
